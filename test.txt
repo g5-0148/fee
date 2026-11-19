@@ -1,0 +1,28 @@
+1 IMPORTANT TOPIC:
+UI :
+
+50 WORDS:
+It is a user interface which helps to connect between user and the webpage . This is the first thing a person sees . better UI design helps in better webpages . It is a container that contains header , footer , main .  It includes everything you see and touch on a screen, such as buttons, icons, menus, colors, and text. 
+
+10 WORDS:
+User Interface (UI) is the visual screen where user interacts with a digital device.
+
+-------------
+
+2 IMPORTANT TOPICS:
+Web application
+JS
+
+Web Application:
+A web Application is a software program that runs inside web Browser and is hosted on server.  It allows user to login , logout also allows in filling forms such as submit button . it sends request to server and it allows application to retrieve, update, or save the required information.
+
+Key-Word: 
+Interactive Browser
+
+---
+
+JS:
+JS( JavaScript ) . It is a programming language that makes web page more interactive and dynamic. It works along HTML and CSS . It directly inside web browser to respond to clicks or counts . it allows to fetch data 
+
+Key-Word:
+Language that makes interactive web page.
