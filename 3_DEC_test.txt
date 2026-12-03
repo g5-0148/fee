@@ -26,16 +26,16 @@ Third-party libraries , Reusable components , Slider features , Image styling , 
 
 ### 25 WORDS FOR ROUTING , NOTIFICATION , PAGINATION , SUPABASE
 
-ROUTING:
+1. ROUTING:
 Routing connects URLs to specific pages using React Router. I used it to navigate between login, signup, and dashboard screens smoothly without reloading the browser.
 
-NOTIFICATION:
+2. NOTIFICATION:
 Notifications show instant pop-up alerts using React Toastify. I used them to confirm successful logins, signups, and logouts, and to warn users about errors.
 
-PAGINATION:
+3. PAGINATION:
 Pagination splits large movie data into smaller pages. I used it with infinite scroll to load new movies smoothly without slowing down the browser.
 
-SUPABASE:
+4. SUPABASE:
 Supabase is an open-source backend platform with a SQL database. I used it to handle user authentication and securely store private notes.
 
 =============
