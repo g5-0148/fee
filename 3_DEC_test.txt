@@ -1,0 +1,42 @@
+### DESCRIBE ANY THREE APPS :
+
+1. MOVIE APP:
+This is a simple movie app built with React. It gets live movie posters from the TMDB API. We can search movies by name and scroll down to load more automatically.   
+
+What I Learned:
+API calls , Axious API , Pagination , React Hooks , Responsive grid.
+
+---
+
+2. NOTES APP:
+This is a secure personal notes app built with React and Supabase. Users can create an account, log in, and save private notes. Only the logged-in user can view, edit, or delete their own notes.   
+
+What I Learned
+User accounts , Protected pages , Full CRUD , Database security , Page routing , State management.
+
+---
+
+3. CROUSEL APP
+This is a World Tour image gallery app built with React. It displays travel photos in an automatic slideshow. Users can click arrows, use dots, or let the pictures slide on their own.   
+
+What I Learned
+Third-party libraries , Reusable components , Slider features , Image styling , Custom CSS.
+
+=============
+
+### 25 WORDS FOR ROUTING , NOTIFICATION , PAGINATION , SUPABASE
+
+ROUTING:
+Routing connects URLs to specific pages using React Router. I used it to navigate between login, signup, and dashboard screens smoothly without reloading the browser.
+
+NOTIFICATION:
+Notifications show instant pop-up alerts using React Toastify. I used them to confirm successful logins, signups, and logouts, and to warn users about errors.
+
+PAGINATION:
+Pagination splits large movie data into smaller pages. I used it with infinite scroll to load new movies smoothly without slowing down the browser.
+
+SUPABASE:
+Supabase is an open-source backend platform with a SQL database. I used it to handle user authentication and securely store private notes.
+
+=============
+	
