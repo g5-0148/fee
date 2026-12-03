@@ -7,7 +7,7 @@ It is a user interface which helps to connect between user and the webpage . Thi
 10 WORDS:
 User Interface (UI) is the visual screen where user interacts with a digital device.
 
--------------
+================
 
 2 IMPORTANT TOPICS:
 Web application
@@ -26,3 +26,33 @@ JS( JavaScript ) . It is a programming language that makes web page more interac
 
 Key-Word:
 Language that makes interactive web page.
+
+================
+
+3 IMPORTANT TOPICS:
+CSS
+React
+Routing
+
+CSS:
+Cascading Style Sheets (CSS) is a language used to style HTML documents. There are 3 types of CSS - Internal CSS , External CSS , Inline CSS. It controls colors, fonts, spacing, and responsive designs across devices. 
+By separating visual presentation from webpage structure, CSS helps developers to enhance an entire website's appearance from one reusable stylesheet, improving speed and maintenance and reusibilty.
+
+Key-Word:
+Language to enhance HTML document.
+
+---
+
+React:
+React is a JavaScript Library. Developers break complex screens into small, reusable components that manage their own state. Using a virtual DOM, It changes only part of webpage that gives smooth web application.
+
+Key-Word:
+It's a JavaScript Library.
+
+---
+
+Routing:
+Routing connects specific URLs to different pages or components in a web app. It lets users move smoothly between screens without reloading the browser, and helps protect private pages from unauthorized access.
+
+Key-Word:
+Page Navigation
